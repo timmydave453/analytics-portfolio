@@ -4,6 +4,12 @@ I work in operational reporting and build dashboards and tools that help teams d
 
 [Portfolio and CV](https://davidsobowale.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/david-sobowale-b94a9530b/)
 
+## Mowe–Ofada Road rainfall and drainage planning
+
+I analysed 167 complete months of hourly rainfall using Python and Excel to plan drainage inspections. May averaged 11 heavy storms and June averaged 269 mm of rain. The proposed field schedule calls for inspections before May.
+
+[Excel dashboard](mowe/Mowe_analysis.xlsx) · [Contractor memo](mowe/Mowe_works_memo.pdf) · [Data, code and project files](mowe/Mowe_portfolio.zip)
+
 ## Cooperative sales and distribution
 
 **The decision:** How much stock should each station receive, and which balances still need follow-up?
