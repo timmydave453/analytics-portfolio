@@ -34,3 +34,7 @@ For example, collections can rise from ₦12m to ₦14m while target attainment 
 ## Excel executive dashboard
 
 The [workbook summary](https://davidsobowale.vercel.app/#analytics) shows 21,411 rows across 10 worksheets, including the compilation tab. The dashboard breaks down totals by worksheet and reports average rows per worksheet.
+
+## Pulpit Cue
+
+[View Pulpit Cue in the church media portfolio](https://davidsobowale.vercel.app/#pulpit-cue)
