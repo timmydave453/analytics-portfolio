@@ -4,6 +4,12 @@ I work in operational reporting and build dashboards and tools that help teams d
 
 [Portfolio and CV](https://davidsobowale.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/david-sobowale-b94a9530b/)
 
+## Amazon delivery reliability | Excel case study
+
+I cleaned 4,243 simulated parcel records and used four types of analytics to choose where to test an extra shift. West logged 181 high-load delays versus 103 at North, even though North had the higher late rate. The four-week forecast put week 25 at 26 late deliveries.
+
+[View the dashboard and case study on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7537057880265519104/)
+
 ## Mowe–Ofada Road rainfall and drainage planning
 
 I analysed 167 complete months of hourly rainfall using Python and Excel to plan drainage inspections. May averaged 11 heavy storms and June averaged 269 mm of rain. The proposed field schedule calls for inspections before May.
