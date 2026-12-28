@@ -1,26 +1,23 @@
-# David Sobowale · Analytics Portfolio
+# David Sobowale | Data & Business Operations Analyst
 
-I work in operational reporting and build dashboards and tools that help teams decide what to do next.
+I turn operational data into actionable insights, dashboards and automated workflows. My background spans economics, revenue administration, tax audit support, financial reconciliation and reporting.
 
-[Portfolio and CV](https://davidsobowale.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/david-sobowale-b94a9530b/)
+[Live portfolio](https://davidsobowale.vercel.app/) · [Download CV](https://davidsobowale.vercel.app/Sobowale-David-Timilehin-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/david-sobowale-b94a9530b/)
 
-## Amazon delivery reliability | Excel case study
+## Selected analytics projects
 
-I cleaned 4,243 simulated parcel records and used four types of analytics to choose where to test an extra shift. West logged 181 high-load delays versus 103 at North, even though North had the higher late rate. The four-week forecast put week 25 at 26 late deliveries.
+| Project | Tools | Decision or outcome |
+|---|---|---|
+| [Revenue & compliance analysis](https://davidsobowale.vercel.app/case-studies/revenue.html) | Excel, reporting | Identify taxpayer follow-up priorities; professional team revenue contribution of over ₦90M across two LIRS postings |
+| [Amazon delivery reliability](https://davidsobowale.vercel.app/case-studies/amazon.html) | Excel | Select where to test extra shift allocation using 4,243 simulated parcel records |
+| [Mowe–Ofada rainfall](mowe/) | Python, Excel | Plan preventive drain clearing before May using 167 complete months of hourly rainfall |
+| [Payment reconciliation](https://davidsobowale.vercel.app/case-studies/reconciliation.html) | Excel | Match fictional receipts and invoices, identify duplicate references and rank balances |
+| [TACMSL distribution](https://davidsobowale.vercel.app/case-studies/distribution.html) | Google Sheets, web reporting | Allocate stock and prioritise outstanding balance follow-up |
+| [SQL practice companion](sql-distribution/) | SQLite, Python | Reproduce station summary, rank outstanding balances and calculate shares on synthetic data |
 
-[View the dashboard and case study on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7537057880265519104/)
+## Interactive demonstration: cooperative distribution
 
-## Mowe–Ofada Road rainfall and drainage planning
-
-I analysed 167 complete months of hourly rainfall using Python and Excel to plan drainage inspections. May averaged 11 heavy storms and June averaged 269 mm of rain. The proposed field schedule calls for inspections before May.
-
-[Excel dashboard](mowe/Mowe_analysis.xlsx) · [Contractor memo](mowe/Mowe_works_memo.pdf) · [Data, code and project files](mowe/Mowe_portfolio.zip)
-
-## Cooperative sales and distribution
-
-**The decision:** How much stock should each station receive, and which balances still need follow-up?
-
-I built reporting views that group orders, rice bags, and oil units by station. The [interactive demo](https://davidsobowale.vercel.app/#distribution-demo) lets you select a station and see all four measures update together.
+[Open the live station dashboard](https://davidsobowale.vercel.app/#distribution-demo) and select a station. The dashboard updates orders, rice, oil and outstanding balance together.
 
 | Sample station | Orders | Rice bags | Oil units | Outstanding |
 | --- | ---: | ---: | ---: | ---: |
@@ -29,18 +26,32 @@ I built reporting views that group orders, rice bags, and oil units by station. 
 | C | 17 | 20 | 10 | ₦90,000 |
 | **Total** | **60** | **75** | **40** | **₦410,000** |
 
-Try selecting Station B in the demo, then compare its totals with the table. Use the [sample CSV](data/station-distribution-sample.csv) to reproduce the station summary in Excel or Google Sheets. The table and demo use sample data.
+[Sample CSV](data/station-distribution-sample.csv) · [SQL queries and reproduction instructions](sql-distribution/)
 
-## Revenue performance reporting
+## Project evidence and findings
 
-Comparing collections with targets helped identify where to focus follow-up. The [revenue case study](https://davidsobowale.vercel.app/#lirs-case) walks through that work.
+### Amazon delivery reliability
+West recorded 181 high-load delays versus North's 103, although North had the higher late rate. The forecast estimated 26 late deliveries in week 25. The dataset is simulated; the proposed shift change was not an implemented Amazon intervention. [Original project post](https://www.linkedin.com/feed/update/urn:li:activity:7537057880265519104/).
 
-For example, collections can rise from ₦12m to ₦14m while target attainment falls from 80% to 70% if the target rises from ₦15m to ₦20m. Showing actuals, attainment, and the remaining gap makes that change visible.
+### Mowe–Ofada rainfall
+May averaged 11 heavy storms; June averaged 269 mm of rainfall. The recommendation is to complete preventive drainage clearing by the end of April. [Excel dashboard](mowe/Mowe_analysis.xlsx) · [Works memo](mowe/Mowe_works_memo.pdf) · [Data and code archive](mowe/Mowe_portfolio.zip).
 
-## Excel executive dashboard
+### Revenue performance reporting
+Collections can increase from ₦12M to ₦14M while target attainment falls from 80% to 70% if target rises from ₦15M to ₦20M. Showing actuals, attainment and gap makes the change visible. [Synthetic browser dashboard](https://davidsobowale.vercel.app/#revenue-collection-excel).
 
-The [workbook summary](https://davidsobowale.vercel.app/#analytics) shows 21,411 rows across 10 worksheets, including the compilation tab. The dashboard breaks down totals by worksheet and reports average rows per worksheet.
+### Excel executive reporting
+The [BAG workbook summary](https://davidsobowale.vercel.app/#analytics) reports 21,411 worksheet rows across 10 worksheets, including a compilation tab. These figures are worksheet-row totals, not deduplicated customer or file counts.
 
-## Pulpit Cue
+## Other systems
 
-[View Pulpit Cue in the church media portfolio](https://davidsobowale.vercel.app/#pulpit-cue)
+[Selah / Gloryland Presenter](https://github.com/timmydave453/Gloryland--Presenter-2) · [Gloryland Connect](https://gloryland-connect.vercel.app/) · [RFM Connect](https://rfm-connect.vercel.app/) · [Pulpit Cue overview](https://davidsobowale.vercel.app/#pulpit-cue)
+
+## Repository guide
+
+- `data/` — public synthetic station distribution CSV
+- `mowe/` — rainfall workbook, works memo and project archive
+- `sql-distribution/` — reproducible SQL practice companion
+
+## Data and disclosure
+
+Public examples distinguish simulated data from professional experience. Real taxpayer, cooperative membership, payment and customer records are not included here. The public-facing revenue example uses newly created synthetic figures; it is not the original operational workbook. The SQL companion is an educational demonstration added to support practice and discussion, not a claim of prior production database work.
